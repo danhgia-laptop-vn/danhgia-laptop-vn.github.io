@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autoruns v14.31 soi sạch ứng dụng ngầm nhưng dễ tắt nhầm mục hệ thống</title>
+<meta name="description" content="Laptop mới mua bật lên rất nhanh, nhưng chỉ sau vài tháng cài thêm phần mềm, màn hình nền đã hiện ra mà ổ đĩa vẫn bận thêm một lúc lâu. Thủ phạm thường là...">
+<link rel="canonical" href="https://danhgia-laptop-vn.github.io/bai-viet/autoruns-v14-31-soi-sach-ung-dung-ngam-nhung-de-tat-nham-muc-he-thong/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=b4223cae">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Autoruns v14.31 soi sạch ứng dụng ngầm nhưng dễ tắt nhầm mục hệ thống">
+<meta property="og:description" content="Laptop mới mua bật lên rất nhanh, nhưng chỉ sau vài tháng cài thêm phần mềm, màn hình nền đã hiện ra mà ổ đĩa vẫn bận thêm một lúc lâu. Thủ phạm thường là...">
+<meta property="og:url" content="https://danhgia-laptop-vn.github.io/bai-viet/autoruns-v14-31-soi-sach-ung-dung-ngam-nhung-de-tat-nham-muc-he-thong/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Sổ tay đánh giá laptop">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Autoruns v14.31 soi sạch ứng dụng ngầm nhưng dễ tắt nhầm mục hệ thống", "description": "Laptop mới mua bật lên rất nhanh, nhưng chỉ sau vài tháng cài thêm phần mềm, màn hình nền đã hiện ra mà ổ đĩa vẫn bận thêm một lúc lâu. Thủ phạm thường là...", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "vi", "mainEntityOfPage": "https://danhgia-laptop-vn.github.io/bai-viet/autoruns-v14-31-soi-sach-ung-dung-ngam-nhung-de-tat-nham-muc-he-thong/", "author": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}, "publisher": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../"><span class="mark" aria-hidden="true">R</span><span class="bn"><b>Sổ tay đánh giá laptop</b><small>Ghi chép của Khoa</small></span></a><nav class="nav" aria-label="Chính"><a href="../../">Trang chủ</a><a href="../../#chu-de-hop">Họp và làm việc</a><a href="../../#chu-de-chip">Chip và thông số</a><a href="../../#chu-de-may-cu">Máy tân trang</a><a href="../../#ve-blog">Về blog</a></nav></div></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Chip và thông số</span></p>
+<article>
+
+
+
+
+
+<h1>Autoruns v14.31 soi sạch ứng dụng ngầm nhưng dễ tắt nhầm mục hệ thống</h1>
+<p>Laptop mới mua bật lên rất nhanh, nhưng chỉ sau vài tháng cài thêm phần mềm, màn hình nền đã hiện ra mà ổ đĩa vẫn bận thêm một lúc lâu. Thủ phạm thường là các chương trình tự khởi động cùng Windows nằm ngoài danh sách của Settings. <strong>Autoruns</strong> (phiên bản 14.31, phát hành ngày 9/12/2026) là công cụ miễn phí thuộc bộ Sysinternals của Microsoft giúp liệt kê toàn bộ vị trí tự kích hoạt trong một cửa sổ duy nhất.</p>
+<p>Để tắt ứng dụng khởi động ngầm an toàn bằng Autoruns, cách làm chuẩn là lưu dự phòng tệp `.arn`, chỉ bỏ tích mục cần tắt thay vì xóa thẳng, và chỉ dùng lệnh Delete cho các dòng màu vàng báo File not found. Với ứng dụng quen thuộc như phần mềm chat, nghe nhạc hay lưu trữ đám mây, công tắc On/Off trong Settings đã đủ dùng; chỉ khi tắt hết ở đó mà máy vẫn chậm hoặc xuất hiện cửa sổ lạ lúc đăng nhập thì mới cần tới Autoruns.</p>
+<h2 id="khac-biet-voi-startup-apps-cua-windows">Khác biệt với Startup apps của Windows</h2>
+<p>Danh sách Startup apps trong Settings hoặc Task Manager thực chất chỉ hiển thị các ứng dụng đã đăng ký tác vụ khởi động với Windows. Task Manager có thêm cột mức ảnh hưởng: Low Impact khi tổng thời gian CPU dưới 300 mili giây và đọc ghi đĩa dưới 292 KB; High Impact khi CPU vượt 1 giây hoặc đĩa vượt 3 MB.</p>
+<ul>
+<li><strong>Thứ Settings bỏ sót:</strong> Dịch vụ tự khởi động (Services), trình điều khiển (Drivers), tác vụ hẹn giờ (Scheduled Tasks), khóa Registry Run/RunOnce, phần mở rộng Explorer, codec và thông báo Winlogon.</li>
+<li><strong>Điểm cộng thực tế:</strong> Autoruns chạy ngay không cần cài đặt, đi kèm bản dòng lệnh xuất kết quả ra CSV hoặc XML để đối chiếu cấu hình nhiều máy định kỳ.</li>
+</ul>
+<p>Nói thẳng, giao diện Startup của Windows chỉ là lớp vỏ cho người dùng phổ thông. Muốn nhìn thấy thứ đang ngầm kéo chậm ổ đĩa, bảng thông số của Autoruns mới là thứ đáng tin, dù giao diện dày đặc chữ nghĩa của nó không hề thân thiện.</p>
+<h2 id="tai-ban-chinh-chu-va-chon-dung-kien-truc-chip">Tải bản chính chủ và chọn đúng kiến trúc chip</h2>
+<p>Tệp tải về từ Microsoft Learn là bản nén ZIP dung lượng khoảng 3,2 MB. Sau khi giải nén (ví dụ vào thư mục `C:\Tools`), bên trong có 6 tệp exe cùng tệp `Eula.txt`, chia rõ theo kiến trúc phần cứng:</p>
+<ul>
+<li><strong>x86, 32-bit:</strong> Tên tệp không có số, bản giao diện 1,75 MB, bản dòng lệnh 1,28 MB (dùng cho Windows 10 bản 32-bit).</li>
+<li><strong>x64, hậu tố 64:</strong> Bản giao diện 1,86 MB, bản dòng lệnh 1,41 MB (dùng cho laptop chip Intel, AMD).</li>
+<li><strong>ARM64, hậu tố 64a:</strong> Bản giao diện 2,00 MB, bản dòng lệnh 1,45 MB (dùng cho laptop chip Snapdragon).</li>
+</ul>
+<p>Chọn sai hậu tố hoặc chạy nhầm bản trên máy Snapdragon là lỗi sơ đẳng hay gặp nhất khi tải công cụ này, nhất là với người dùng quen tay tải bản 64-bit truyền thống. Khi tổng hợp ghi chú kỹ thuật từ <a href="https://www.reviewlaptop.vn/autoruns-tat-ung-dung-khoi-dong-windows/"><strong>reviewlaptop.vn</strong></a>, việc tách bạch hai lớp xử lý giữa Settings và Autoruns giúp giảm hẳn rủi ro đụng chạm nhầm vào driver hệ thống.</p>
+<h2 id="quyen-quan-tri-va-loi-hay-gap-khi-mo">Quyền quản trị và lỗi hay gặp khi mở</h2>
+<p>Muốn can thiệp sâu, bắt buộc phải nhấp chuột phải vào `Autoruns64.exe` (hoặc bản `64a` trên chip Snapdragon) và chọn Run as administrator, sau đó bấm Yes ở hộp thoại User Account Control và Agree ở lần chạy đầu (bản dòng lệnh có thể thêm khóa `/accepteula`).</p>
+<p>Nhược điểm thực tế của công cụ này nằm ở chính thao tác mở và chờ quét. Nếu chỉ nhấp đúp bình thường, Autoruns vẫn chạy nhưng thanh tiêu đề sẽ nhắc `run as Administrator for complete scan` và toàn bộ mục cấp hệ thống bị khóa không sửa được; lúc đó phải vào menu File chọn lại Run as Administrator. Ngoài ra, lệnh nâng quyền đôi khi không phản hồi, và nếu người dùng vội vàng bỏ tích khi thanh trạng thái phía dưới vẫn đang chạy `Scanning` thay vì chữ `Ready`, danh sách hiển thị sẽ bị thiếu.</p>
+<h2 id="nguyen-tac-kiem-tra-truoc-khi-tat">Nguyên tắc kiểm tra trước khi tắt</h2>
+<ul>
+<li>Luôn đợi thanh trạng thái chuyển sang chữ `Ready` mới bắt đầu thao tác.</li>
+<li>Phân loại hai lớp: app chat, nghe nhạc tắt ở Settings; dịch vụ, driver, tác vụ ẩn mới xử lý trong Autoruns.</li>
+<li>Không xóa bừa các mục hệ thống; ưu tiên bỏ tích để có thể khôi phục khi máy phát sinh lỗi.</li>
+</ul>
+<p>Autoruns v14.31 không phải công cụ để bấm cho vui tay, nhưng nếu tuân thủ đúng quy tắc chạy quyền quản trị và chờ chữ `Ready`, đây là cách nhanh nhất để dọn sạch những thứ đang âm thầm kéo chậm chiếc laptop của bạn.</p>
+<p class="gia">Đăng ngày 14/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../onlyoffice-desktop-editors-du-nhe-cho-laptop-van-phong-4-gb-ram/">OnlyOffice Desktop Editors đủ nhẹ cho laptop văn phòng 4 GB RAM</a></li>
+<li><a href="../laptop-ram-it-chi-can-sumatrapdf-10-56-mb-la-du-doc-tai-lieu/">Laptop RAM ít chỉ cần SumatraPDF 10,56 MB là đủ đọc tài liệu</a></li>
+<li><a href="../den-nen-trang-du-dung-hon-rgb-nhieu-vung-khi-go-dem/">Đèn nền trắng đủ dùng hơn RGB nhiều vùng khi gõ đêm</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">K</span><div><h2 class="w-t">Khoa</h2><p>Mình ghi lại cách đọc đánh giá laptop, kèm bảng đối chiếu cho máy đời 2025 và 2026.</p><a class="more" href="../../#ve-blog">Về blog</a></div></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-hop"><span>Họp và làm việc</span></a></li><li><a href="../../#chu-de-chip"><span>Chip và thông số</span></a></li><li><a href="../../#chu-de-may-cu"><span>Máy tân trang</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p><b>Sổ tay đánh giá laptop</b>, blog cá nhân của Khoa. Ghi chép đọc đánh giá laptop đời 2025 và 2026.</p><p class="sm">Nội dung viết lại từ tài liệu và kết quả đo công khai. Năm 2026.</p></div></footer>
+</body>
+</html>
