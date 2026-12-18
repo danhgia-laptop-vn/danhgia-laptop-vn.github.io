@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Màn 120Hz chưa chắc bật được Dynamic Refresh Rate trên Windows 11</title>
+<meta name="description" content="Tần số quét 120Hz giúp chữ khi cuộn trang bớt nhòe với thời gian mỗi khung hình chỉ 8,3 mili giây, nhưng đổi lại tấm nền và GPU phải vẽ lại hình ảnh gấp...">
+<link rel="canonical" href="https://danhgia-laptop-vn.github.io/bai-viet/man-120hz-chua-chac-bat-duoc-dynamic-refresh-rate-tren-windows-11/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=b4223cae">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Màn 120Hz chưa chắc bật được Dynamic Refresh Rate trên Windows 11">
+<meta property="og:description" content="Tần số quét 120Hz giúp chữ khi cuộn trang bớt nhòe với thời gian mỗi khung hình chỉ 8,3 mili giây, nhưng đổi lại tấm nền và GPU phải vẽ lại hình ảnh gấp...">
+<meta property="og:url" content="https://danhgia-laptop-vn.github.io/bai-viet/man-120hz-chua-chac-bat-duoc-dynamic-refresh-rate-tren-windows-11/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Sổ tay đánh giá laptop">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Màn 120Hz chưa chắc bật được Dynamic Refresh Rate trên Windows 11", "description": "Tần số quét 120Hz giúp chữ khi cuộn trang bớt nhòe với thời gian mỗi khung hình chỉ 8,3 mili giây, nhưng đổi lại tấm nền và GPU phải vẽ lại hình ảnh gấp...", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "vi", "mainEntityOfPage": "https://danhgia-laptop-vn.github.io/bai-viet/man-120hz-chua-chac-bat-duoc-dynamic-refresh-rate-tren-windows-11/", "author": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}, "publisher": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../"><span class="mark" aria-hidden="true">R</span><span class="bn"><b>Sổ tay đánh giá laptop</b><small>Ghi chép của Khoa</small></span></a><nav class="nav" aria-label="Chính"><a href="../../">Trang chủ</a><a href="../../#chu-de-hop">Họp và làm việc</a><a href="../../#chu-de-chip">Chip và thông số</a><a href="../../#chu-de-may-cu">Máy tân trang</a><a href="../../#ve-blog">Về blog</a></nav></div></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Chip và thông số</span></p>
+<article>
+
+
+
+
+
+
+<h1>Màn 120Hz chưa chắc bật được Dynamic Refresh Rate trên Windows 11</h1>
+<p>Tần số quét 120Hz giúp chữ khi cuộn trang bớt nhòe với thời gian mỗi khung hình chỉ 8,3 mili giây, nhưng đổi lại tấm nền và GPU phải vẽ lại hình ảnh gấp đôi so với mức 60Hz (16,7 mili giây). <strong>Dynamic Refresh Rate</strong> (DRR) trên Windows 11 sinh ra để giải quyết đúng sự đánh đổi này: tự hạ xuống 60Hz khi bạn đọc email, soạn văn bản và tự nâng lên 120Hz lúc cuộn trang hay viết bằng bút.</p>
+<p>Tuy nhiên, không phải cứ laptop màn hình 120Hz là bật được. Để công tắc DRR xuất hiện trong `Settings &gt; System &gt; Display &gt; Advanced display`, máy bắt buộc phải chạy Windows 11, sở hữu tấm nền hỗ trợ VRR từ 120Hz trở lên và dùng driver đồ họa chuẩn WDDM 3.0 trở lên.</p>
+<h2 id="kiem-tra-man-hinh-va-dieu-kien-vrr">Kiểm tra màn hình và điều kiện VRR</h2>
+<p>Nhiều mẫu laptop quảng cáo màn hình 120Hz hoặc 144Hz nhưng thực tế vẫn thiếu VRR (Variable Refresh Rate). Đây là nhược điểm dễ gặp nhất: dù thông số tần số quét trên giấy rất cao, công tắc DRR của Windows 11 vẫn biến mất hoàn toàn nếu tấm nền không có năng lực VRR.</p>
+<p>Cùng chủ đề, <a href="https://hungphatlaptop.com/laptop-esports-2026-man-144hz-den-240hz/"><strong>Hưng Phát Laptop</strong></a> từng viết một bài kỹ hơn về phần này.</p>
+<p>Để kiểm tra, bạn vào `Settings &gt; System &gt; Display &gt; Advanced display` và nhìn vào khung <strong>Display information</strong>. Kết quả đạt chuẩn là hệ thống xác nhận màn hình có hỗ trợ VRR. Cần phân biệt rõ: VRR (thường gắn với G-SYNC hoặc FreeSync) là năng lực của tấm nền và GPU để khử xé hình trong game, còn DRR là chính sách của Windows tận dụng phần cứng VRR đó cho tác vụ văn phòng hằng ngày.</p>
+<h2 id="driver-wddm-3-0-va-rao-can-cap-nhat">Driver WDDM 3.0 và rào cản cập nhật</h2>
+<p>Theo tài liệu từ blog DirectX Developer của Microsoft (công bố ngày 28/06/2021), DRR đòi hỏi driver đồ họa đạt chuẩn WDDM 3.0 trở lên có hỗ trợ tính năng này. Bạn có thể tự kiểm tra bằng cách nhấn `Windows + R`, gõ `dxdiag`, nhấn Enter rồi mở thẻ <strong>Display</strong> để xem dòng <strong>Driver Model</strong> (chẳng hạn WDDM 3.1 hoặc 3.2).</p>
+<p>Một điểm bất tiện khác là với laptop có card đồ họa rời, `dxdiag` sẽ hiện hai thẻ Display và bạn phải kiểm tra cả hai. Ngoài ra, Microsoft cho biết driver hỗ trợ DRR được phân phối qua Windows Update, nhưng một số dòng laptop vẫn phải chờ hãng sản xuất phát hành bản cập nhật riêng. Nếu đang dùng Windows 10, bạn cũng không có tùy chọn này.</p>
+<h2 id="tac-vu-thuc-te-va-hieu-qua-pin">Tác vụ thực tế và hiệu quả pin</h2>
+<p>Khi đủ điều kiện và bật DRR trong mục <strong>Advanced display</strong>, Windows 11 sẽ tự chuyển đổi tần số quét mà không cần bạn chỉnh tay mỗi lần đổi việc. Trang hỗ trợ của Microsoft xác nhận việc giảm tần số quét giúp kéo dài thời lượng pin trên laptop và máy tính bảng, đồng thời DRR không làm ảnh hưởng tới các tựa game vốn được thiết kế cho VRR.</p>
+<p>Nếu muốn đối chiếu thêm chi tiết từng bước bật theo menu và cách xử lý lỗi không hiện công tắc, bạn có thể xem lại ghi chép tại <a href="https://www.reviewlaptop.vn/dynamic-refresh-rate-windows-11-cach-bat/"><strong>ReviewLaptop</strong></a> trước khi kết luận do phần cứng hay do driver.</p>
+<h2 id="checklist-kiem-tra-nhanh-truoc-khi-bat">Checklist kiểm tra nhanh trước khi bật</h2>
+<ul>
+<li>Hệ điều hành: bắt buộc là Windows 11.</li>
+<li>Màn hình: có xác nhận hỗ trợ VRR và tần số quét tối thiểu 120Hz trong `Advanced display`.</li>
+<li>Driver: mục <strong>Driver Model</strong> trong `dxdiag` đạt WDDM 3.0 trở lên trên cả card tích hợp lẫn card rời.</li>
+<li>Cập nhật: kiểm tra mục Windows Update nếu thông số đã đủ nhưng công tắc vẫn ẩn.</li>
+</ul>
+<p>Bước tiếp theo bạn nên làm là mở ngay `Advanced display` và `dxdiag` trên máy mình để xem phần cứng có bị khuyết VRR hay thiếu WDDM 3.0 không, thay vì chỉ nhìn vào con số 120Hz hay 144Hz trên bảng thông số quảng cáo.</p>
+<p class="gia">Đăng ngày 18/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../ryzen-ai-max-395-nap-ai-lon-hon-rtx-4070-laptop-nhung-ket-ram-han/">Ryzen AI Max+ 395 nạp AI lớn hơn RTX 4070 laptop nhưng kẹt RAM hàn</a></li>
+<li><a href="../phat-wi-fi-tu-laptop-windows-11-va-10-chi-can-bat-mobile-hotspot/">Phát Wi-Fi từ laptop Windows 11 và 10 chỉ cần bật Mobile Hotspot</a></li>
+<li><a href="../ryzen-5-220-hut-43-da-nhan-vi-4-nhan-zen-4c-bi-ghim-o-28w/">Ryzen 5 220 hụt 43% đa nhân vì 4 nhân Zen 4c bị ghìm ở 28W</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">K</span><div><h2 class="w-t">Khoa</h2><p>Mình ghi lại cách đọc đánh giá laptop, kèm bảng đối chiếu cho máy đời 2025 và 2026.</p><a class="more" href="../../#ve-blog">Về blog</a></div></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-hop"><span>Họp và làm việc</span></a></li><li><a href="../../#chu-de-chip"><span>Chip và thông số</span></a></li><li><a href="../../#chu-de-may-cu"><span>Máy tân trang</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p><b>Sổ tay đánh giá laptop</b>, blog cá nhân của Khoa. Ghi chép đọc đánh giá laptop đời 2025 và 2026.</p><p class="sm">Nội dung viết lại từ tài liệu và kết quả đo công khai. Năm 2026.</p></div></footer>
+</body>
+</html>
