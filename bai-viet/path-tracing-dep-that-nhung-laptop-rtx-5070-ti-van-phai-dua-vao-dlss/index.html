@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Path tracing đẹp thật nhưng laptop RTX 5070 Ti vẫn phải dựa vào DLSS</title>
+<meta name="description" content="Đặt cạnh ray tracing lai vốn chỉ bật thêm vài hiệu ứng phản chiếu hay bóng đổ, path tracing tính lại toàn bộ đường đi của ánh sáng qua nhiều lần nảy. Điểm...">
+<link rel="canonical" href="https://danhgia-laptop-vn.github.io/bai-viet/path-tracing-dep-that-nhung-laptop-rtx-5070-ti-van-phai-dua-vao-dlss/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=b4223cae">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Path tracing đẹp thật nhưng laptop RTX 5070 Ti vẫn phải dựa vào DLSS">
+<meta property="og:description" content="Đặt cạnh ray tracing lai vốn chỉ bật thêm vài hiệu ứng phản chiếu hay bóng đổ, path tracing tính lại toàn bộ đường đi của ánh sáng qua nhiều lần nảy. Điểm...">
+<meta property="og:url" content="https://danhgia-laptop-vn.github.io/bai-viet/path-tracing-dep-that-nhung-laptop-rtx-5070-ti-van-phai-dua-vao-dlss/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Sổ tay đánh giá laptop">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Path tracing đẹp thật nhưng laptop RTX 5070 Ti vẫn phải dựa vào DLSS", "description": "Đặt cạnh ray tracing lai vốn chỉ bật thêm vài hiệu ứng phản chiếu hay bóng đổ, path tracing tính lại toàn bộ đường đi của ánh sáng qua nhiều lần nảy. Điểm...", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "vi", "mainEntityOfPage": "https://danhgia-laptop-vn.github.io/bai-viet/path-tracing-dep-that-nhung-laptop-rtx-5070-ti-van-phai-dua-vao-dlss/", "author": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}, "publisher": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../"><span class="mark" aria-hidden="true">R</span><span class="bn"><b>Sổ tay đánh giá laptop</b><small>Ghi chép của Khoa</small></span></a><nav class="nav" aria-label="Chính"><a href="../../">Trang chủ</a><a href="../../#chu-de-hop">Họp và làm việc</a><a href="../../#chu-de-chip">Chip và thông số</a><a href="../../#chu-de-may-cu">Máy tân trang</a><a href="../../#ve-blog">Về blog</a></nav></div></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Chip và thông số</span></p>
+<article>
+
+
+
+
+
+
+
+<h1>Path tracing đẹp thật nhưng laptop RTX 5070 Ti vẫn phải dựa vào DLSS</h1>
+<p>Đặt cạnh ray tracing lai vốn chỉ bật thêm vài hiệu ứng phản chiếu hay bóng đổ, path tracing tính lại toàn bộ đường đi của ánh sáng qua nhiều lần nảy. Điểm khác biệt cốt lõi nằm ở thuật toán: thay vì vẽ cảnh bằng raster rồi đắp từng lớp dò tia rời rạc, công nghệ này xử lý ánh sáng trực tiếp lẫn gián tiếp trong một phép tính chung. Đổi lại, phần cứng laptop gánh tải rất nặng.</p>
+<p>Ở độ phân giải 1080p kèm DLSS Balanced, NVIDIA GeForce RTX 5070 Ti Laptop 12GB đạt 56,7 FPS trong Resident Evil Requiem. Con số này chưa chạm mốc 60 FPS dù đã bật hỗ trợ dựng hình bằng AI, cho thấy khoảng cách rõ rệt giữa thông số lý thuyết và khả năng chạy thực tế.</p>
+<h2 id="path-tracing-khac-ray-tracing-lai-o-diem-nao">Path tracing khác ray tracing lai ở điểm nào</h2>
+<p>Trong phần lớn game hiện nay, ray tracing chạy theo kiểu lai: cảnh chính vẫn dựng bằng raster, còn nhân RT chỉ tính thêm bóng đổ hoặc phản chiếu theo từng công tắc riêng. Path tracing—hay còn gọi là full ray tracing—gom mọi thứ về một lượt tính duy nhất, biến cả biển hiệu neon, đèn đường lẫn đèn xe thành nguồn sáng thật. Trong Alan Wake 2, mức trung bình tính một lần nảy tia, còn mức cao đẩy lên tối đa ba lần nảy.</p>
+<p>Cùng chủ đề, <a href="https://hungphatlaptop.com/amd-rdna-5-gpu-thach-thuc-rtx-5080/"><strong>Hưng Phát Laptop</strong></a> từng viết một bài kỹ hơn về phần này.</p>
+<p>Ghi nhận thực tế cho thấy hình ảnh có chiều sâu hơn hẳn nhờ ánh sáng gián tiếp và hiện tượng ám màu giữa các vật thể. Tuy nhiên, đây là nấc thiết lập riêng chứ không bật sẵn cho mọi cấu hình. Danh sách game hỗ trợ hiện có Cyberpunk 2077, Alan Wake 2, Indiana Jones and the Great Circle, DOOM: The Dark Ages, FBC: Firebreak, Resident Evil Requiem và Pragmata.</p>
+<h2 id="chi-phi-hieu-nang-tren-rtx-5070-ti-laptop">Chi phí hiệu năng trên RTX 5070 Ti Laptop</h2>
+<p>Theo số liệu từ NotebookCheck, RTX 5070 Ti Laptop dùng kiến trúc Blackwell với 5888 nhân CUDA, 12GB VRAM GDDR7, băng thông 672 GB/s và sức mạnh AI đạt 992 TOPS INT8. Điểm tổng hợp ghi nhận 43722 ở Fire Strike và 16739,5 ở Time Spy. Cấu hình này đủ mạnh cho game raster truyền thống, nhưng khi bật path tracing ở Resident Evil Requiem tại 1080p cùng DLSS Balanced, tốc độ khung hình chỉ dừng ở 56,7 FPS.</p>
+<p>Nhìn vào con số trên, việc kỳ vọng laptop tầm trung chạy mượt công nghệ này ở độ phân giải gốc là thiếu thực tế. Mức 12GB VRAM GDDR7 giúp chứa dữ liệu ánh sáng tốt hơn, song nhân RT vẫn chạm ngưỡng giới hạn rất nhanh khi số lần nảy tia tăng lên.</p>
+<h2 id="vi-sao-anh-tho-bi-nhieu-va-phai-phu-thuoc-dlss">Vì sao ảnh thô bị nhiễu và phải phụ thuộc DLSS</h2>
+<p>Do game phải hoàn thành mỗi khung hình trong vài phần trăm giây, GPU chỉ bắn được một lượng tia mẫu ngẫu nhiên hạn chế. Điểm ảnh nào trúng nguồn sáng sẽ rực lên, điểm trượt bị tối om, tạo ra lớp hạt lấm tấm giống ảnh chụp đêm bằng điện thoại. Để giải quyết, hệ thống buộc phải dùng thuật toán lấy mẫu như ReSTIR kết hợp khử nhiễu và nâng độ phân giải bằng AI, nội dung được phân tích chi tiết hơn trên <a href="https://www.reviewlaptop.vn/path-tracing-la-gi-khac-ray-tracing-gpu-laptop/"><strong>reviewlaptop.vn</strong></a> về giới hạn phần cứng di động.</p>
+<p>Điều này đồng nghĩa người chơi không còn chạy độ phân giải gốc đúng nghĩa. Bạn đánh đổi độ sắc nét nguyên bản lấy ánh sáng chân thực hơn và tốc độ khung hình chấp nhận được.</p>
+<h2 id="nhung-viec-can-kiem-truoc-khi-xuong-tien">Những việc cần kiểm trước khi xuống tiền</h2>
+<p>Nếu mục tiêu mua laptop là trải nghiệm path tracing, bạn nên kiểm tra kỹ ba điểm sau trước khi quyết định:</p>
+<ul>
+<li><strong>Xem đúng mục thiết lập trong menu game:</strong> Game quảng cáo có ray tracing chưa chắc đã hỗ trợ path tracing, cần đối chiếu danh sách game xác nhận như Cyberpunk 2077 hay Alan Wake 2.</li>
+<li><strong>Lấy RTX 5070 Ti Laptop 12GB làm mốc tham chiếu:</strong> Với 5888 nhân CUDA và 12GB GDDR7, GPU này mới đạt 56,7 FPS ở 1080p khi bật DLSS Balanced; các GPU thấp hơn sẽ tụt khung hình sâu hơn nữa.</li>
+<li><strong>Chấp nhận dùng DLSS ở mức cân bằng:</strong> Đừng kỳ vọng tắt AI upscaling mà vẫn giữ được mức khung hình ổn định trên máy xách tay.</li>
+</ul>
+<p class="gia">Đăng ngày 28/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../nguoi-dung-laptop-65w-100w-cam-sac-140w-co-lam-chai-pin-khong/">Người dùng laptop 65W, 100W cắm sạc 140W có làm chai pin không?</a></li>
+<li><a href="../equalizer-apo-lam-ro-loi-thoai-nhung-khong-cuu-noi-loa-thieu-tram/">Equalizer APO làm rõ lời thoại nhưng không cứu nổi loa thiếu trầm</a></li>
+<li><a href="../arc-b390-dat-73-diem-rtx-5050-nhung-igpu-van-kho-thay-card-roi/">Arc B390 đạt 73% điểm RTX 5050 nhưng iGPU vẫn khó thay card rời</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">K</span><div><h2 class="w-t">Khoa</h2><p>Mình ghi lại cách đọc đánh giá laptop, kèm bảng đối chiếu cho máy đời 2025 và 2026.</p><a class="more" href="../../#ve-blog">Về blog</a></div></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-hop"><span>Họp và làm việc</span></a></li><li><a href="../../#chu-de-chip"><span>Chip và thông số</span></a></li><li><a href="../../#chu-de-may-cu"><span>Máy tân trang</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p><b>Sổ tay đánh giá laptop</b>, blog cá nhân của Khoa. Ghi chép đọc đánh giá laptop đời 2025 và 2026.</p><p class="sm">Nội dung viết lại từ tài liệu và kết quả đo công khai. Năm 2026.</p></div></footer>
+</body>
+</html>
