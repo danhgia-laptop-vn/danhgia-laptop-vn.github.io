@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Llama 3.1 8B ngốn tới 16GB VRAM chỉ cho KV cache ở mức 128K token</title>
+<meta name="description" content="Tại sao một mô hình AI 8B chạy mượt ở vài câu hỏi đầu nhưng lại đứng hình ngay khi bạn dán vào một tập tài liệu dài? Câu trả lời nằm ở KV cache — phần bộ...">
+<link rel="canonical" href="https://danhgia-laptop-vn.github.io/bai-viet/llama-3-1-8b-ngon-toi-16gb-vram-chi-cho-kv-cache-o-muc-128k-token/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=b4223cae">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Llama 3.1 8B ngốn tới 16GB VRAM chỉ cho KV cache ở mức 128K token">
+<meta property="og:description" content="Tại sao một mô hình AI 8B chạy mượt ở vài câu hỏi đầu nhưng lại đứng hình ngay khi bạn dán vào một tập tài liệu dài? Câu trả lời nằm ở KV cache — phần bộ...">
+<meta property="og:url" content="https://danhgia-laptop-vn.github.io/bai-viet/llama-3-1-8b-ngon-toi-16gb-vram-chi-cho-kv-cache-o-muc-128k-token/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Sổ tay đánh giá laptop">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Llama 3.1 8B ngốn tới 16GB VRAM chỉ cho KV cache ở mức 128K token", "description": "Tại sao một mô hình AI 8B chạy mượt ở vài câu hỏi đầu nhưng lại đứng hình ngay khi bạn dán vào một tập tài liệu dài? Câu trả lời nằm ở KV cache — phần bộ...", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "vi", "mainEntityOfPage": "https://danhgia-laptop-vn.github.io/bai-viet/llama-3-1-8b-ngon-toi-16gb-vram-chi-cho-kv-cache-o-muc-128k-token/", "author": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}, "publisher": {"@type": "Organization", "name": "Sổ tay đánh giá laptop"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../"><span class="mark" aria-hidden="true">R</span><span class="bn"><b>Sổ tay đánh giá laptop</b><small>Ghi chép của Khoa</small></span></a><nav class="nav" aria-label="Chính"><a href="../../">Trang chủ</a><a href="../../#chu-de-hop">Họp và làm việc</a><a href="../../#chu-de-chip">Chip và thông số</a><a href="../../#chu-de-may-cu">Máy tân trang</a><a href="../../#ve-blog">Về blog</a></nav></div></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Chip và thông số</span></p>
+<article>
+
+
+
+
+
+
+
+<h1>Llama 3.1 8B ngốn tới 16GB VRAM chỉ cho KV cache ở mức 128K token</h1>
+<p>Tại sao một mô hình AI 8B chạy mượt ở vài câu hỏi đầu nhưng lại đứng hình ngay khi bạn dán vào một tập tài liệu dài? Câu trả lời nằm ở <strong>KV cache</strong> — phần bộ nhớ phình to theo từng chữ bạn nhập vào và từng chữ mô hình nhả ra.</p>
+<p><strong>KV cache</strong> là vùng nhớ nơi mô hình ngôn ngữ cất lại kết quả đã tính (gồm cặp Key và Value) cho toàn bộ các token trước đó trong cuộc trò chuyện. Nhờ có nó, mô hình không phải đọc lại từ đầu mỗi khi sinh thêm một chữ mới, giúp khối lượng tính toán ở mỗi bước chỉ tăng tuyến tính thay vì tăng theo bình phương. Đổi lại, trọng số mô hình có dung lượng cố định từ lúc tải về, còn KV cache thì dài ra liên tục và ăn thẳng vào phần VRAM vốn đã chật chội của card đồ họa rời trên laptop.</p>
+<h2 id="doi-chieu-muc-ngon-vram-theo-do-dai-hoi-thoai">Đối chiếu mức ngốn VRAM theo độ dài hội thoại</h2>
+<p>Dựa trên thông số công khai từ tệp `config.json` ở định dạng 16 bit (2 byte mỗi giá trị), mức tiêu tốn bộ nhớ của ba mô hình phổ biến chênh lệch rất lớn khi đặt cạnh nhu cầu thực tế:</p>
+<p>Cùng chủ đề, <a href="https://hungphatlaptop.com/dell-latitude-7530-hieu-nang-va-gioi-han-ai/"><strong>Hưng Phát Laptop</strong></a> từng viết một bài kỹ hơn về phần này.</p>
+<p>| Mô hình | Dung lượng / token | Mức 4K token (hỏi đáp ngắn) | Mức 8K token (đọc tài liệu vừa) | Đánh giá cho laptop |</p>
+<p>| --- | --- | --- | --- | --- |</p>
+<p>| <strong>Llama 3.1 8B</strong> | 128KB | 0,5GB | 1GB | Đạt ở ngữ cảnh ngắn, dễ tràn VRAM khi kéo dài lên 128K (tốn tới 16GB) |</p>
+<p>| <strong>Ministral 3 8B</strong> | 136KB | 0,53GB | 1,06GB | Tốn hơn Llama 3.1 8B do có 34 lớp lưu đủ Key và Value |</p>
+<p>| <strong>Qwen3.5 9B</strong> | 32KB | 0,125GB | 0,25GB | Tối ưu nhất nhờ chỉ có 8/32 lớp lưu đủ KV cho từng token |</p>
+<p>Nhìn vào bảng đối chiếu, điểm dễ gây hụt hẫng nhất khi chạy AI cục bộ là người dùng thường chỉ nhìn dung lượng tệp mô hình lúc tải về mà quên mất phần bộ nhớ đệm này. Với <strong>Llama 3.1 8B</strong>, ở mức 4K token (4.096 token), KV cache chỉ chiếm 0,5GB. Nhưng nếu bạn mở rộng cửa sổ ngữ cảnh lên 128K token, riêng phần KV cache đã ngốn tới 16GB VRAM — con số đủ sức làm nghẽn hầu hết card đồ họa rời trên laptop phổ thông trước khi kịp tính đến phần trọng số mô hình.</p>
+<h2 id="vi-sao-cung-co-8b-9b-nhung-muc-an-vram-lai-chenh-4-lan">Vì sao cùng cỡ 8B-9B nhưng mức ăn VRAM lại chênh 4 lần</h2>
+<p>Công thức tính dung lượng KV cache là: `2 x số lớp x số đầu KV x kích thước mỗi đầu x số token x số byte`. Như phân tích chi tiết trên <a href="https://www.reviewlaptop.vn/kv-cache-la-gi-vi-sao-chat-ai-cuc-bo-cang-dai/"><strong>reviewlaptop.vn</strong></a>, các thông số này đều nằm sẵn trong `num_hidden_layers`, `num_key_value_heads` và `head_dim` của tệp cấu hình.</p>
+<p>Có hai nhược điểm thực tế khiến người dùng dễ tính sai:</p>
+<ul>
+<li><strong>Nhầm số đầu truy vấn với số đầu KV:</strong> Llama 3.1 8B có 32 đầu truy vấn nhưng chỉ dùng 8 đầu KV nhờ kỹ thuật GQA (4 đầu truy vấn dùng chung 1 bộ Key và Value). Nếu lấy nhầm số 32 để nhân, mức ước tính sẽ bị phồng lên gấp 4 lần.</li>
+<li><strong>Bỏ qua cơ chế lớp lai:</strong> Qwen3.5 9B có tổng cộng 32 lớp, nhưng 24 lớp dùng cơ chế chú ý tuyến tính (chỉ giữ trạng thái gộp cố định), chỉ 8 lớp còn lại mới lưu đủ KV cho từng token. Một số mô hình khác như Gemma 3 bản 4B lại dùng cửa sổ trượt 1.024 token nên không nhớ toàn bộ lịch sử.</li>
+</ul>
+<h2 id="cach-kiem-tra-nhanh-truoc-khi-tai-mo-hinh-ve-may">Cách kiểm tra nhanh trước khi tải mô hình về máy</h2>
+<p>Để tránh cảnh máy báo tràn VRAM giữa chừng khi đang xử lý tài liệu, bạn nên kiểm tra nhanh tệp `config.json` của mô hình trước khi tải:</p>
+<ul>
+<li>Mở tệp cấu hình, tìm các mục `layer_types` hoặc `sliding_window` xem mô hình có lưu KV cho toàn bộ các lớp hay không.</li>
+<li>Tính thử dung lượng mỗi token ở 16 bit rồi nhân với độ dài ngữ cảnh bạn hay dùng (4K, 8K hay cao hơn) để cộng vào dung lượng trọng số.</li>
+<li>Nếu laptop có VRAM hạn chế nhưng hay dán văn bản dài, ưu tiên các mô hình có tỷ lệ lớp lưu KV thấp như Qwen3.5 9B (32KB/token) thay vì các bản lưu đủ toàn bộ lớp như Ministral 3 8B (136KB/token).</li>
+</ul>
+<p>Quay lại tình huống mô hình 8B bỗng dưng đứng hình khi bạn dán tập tài liệu dài: nguyên nhân không nằm ở việc chip yếu đi, mà do cuốn sổ KV cache đã phình to quá mức VRAM còn trống của card đồ họa. Giữ cửa sổ ngữ cảnh ở mức vừa đủ dùng và chọn kiến trúc tiết kiệm KV cache là cách duy nhất để chat AI cục bộ trên laptop không bị đứt gánh giữa đường.</p>
+<p class="gia">Đăng ngày 29/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../path-tracing-dep-that-nhung-laptop-rtx-5070-ti-van-phai-dua-vao-dlss/">Path tracing đẹp thật nhưng laptop RTX 5070 Ti vẫn phải dựa vào DLSS</a></li>
+<li><a href="../nguoi-dung-laptop-65w-100w-cam-sac-140w-co-lam-chai-pin-khong/">Người dùng laptop 65W, 100W cắm sạc 140W có làm chai pin không?</a></li>
+<li><a href="../equalizer-apo-lam-ro-loi-thoai-nhung-khong-cuu-noi-loa-thieu-tram/">Equalizer APO làm rõ lời thoại nhưng không cứu nổi loa thiếu trầm</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">K</span><div><h2 class="w-t">Khoa</h2><p>Mình ghi lại cách đọc đánh giá laptop, kèm bảng đối chiếu cho máy đời 2025 và 2026.</p><a class="more" href="../../#ve-blog">Về blog</a></div></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-hop"><span>Họp và làm việc</span></a></li><li><a href="../../#chu-de-chip"><span>Chip và thông số</span></a></li><li><a href="../../#chu-de-may-cu"><span>Máy tân trang</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p><b>Sổ tay đánh giá laptop</b>, blog cá nhân của Khoa. Ghi chép đọc đánh giá laptop đời 2025 và 2026.</p><p class="sm">Nội dung viết lại từ tài liệu và kết quả đo công khai. Năm 2026.</p></div></footer>
+</body>
+</html>
